@@ -1,0 +1,130 @@
+/* Variables de marca */
+:root {
+    --color-primary: #b8292f;
+    --color-primary-hover: #961e23;
+    --color-gold: #e0a96d;
+    --bg-main: #0f0f11;
+    --bg-surface: #16161a;
+    --bg-card: #1e1e24;
+    --text-muted-light: #b8b8c2;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-main);
+    color: #fff;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Utilidades de color */
+.text-colorada { color: var(--color-primary) !important; }
+.text-gold { color: var(--color-gold) !important; }
+.text-light-muted { color: var(--text-muted-light); }
+.bg-dark-main { background-color: var(--bg-main); }
+.bg-dark-surface { background-color: var(--bg-surface); }
+.bg-dark-card { background-color: var(--bg-card); }
+.bg-colorada { background-color: var(--color-primary); }
+.bg-colorada-soft { background-color: rgba(184, 41, 47, 0.25); border: 1px solid rgba(224, 169, 109, 0.4); }
+
+.tracking-widest {
+    letter-spacing: 0.14em;
+    font-size: 0.75rem;
+}
+
+/* Barra legal superior (+18) */
+.legal-bar {
+    background-color: #08080a;
+    color: #d4d4dc;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.8rem;
+}
+
+/* Navbar */
+.custom-navbar {
+    background-color: rgba(15, 15, 17, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logo-text {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* Botón principal */
+.btn-colorada {
+    background-color: var(--color-primary);
+    color: #fff;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-colorada:hover {
+    background-color: var(--color-primary-hover);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Hero Section con tipografía fluida (responsiva) */
+.hero-section {
+    min-height: 85vh;
+    background: linear-gradient(rgba(15, 15, 17, 0.68), rgba(15, 15, 17, 0.88)),
+                url('https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+
+.hero-title {
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    max-width: 620px;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+/* Tarjetas de bebidas */
+.menu-img {
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-hover {
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary) !important;
+}
+
+/* Banner Carnaval */
+.bg-colorada-gradient {
+    background: linear-gradient(135deg, #8f1d22 0%, #b8292f 50%, #6e1216 100%);
+}
+
+/* Redes sociales */
+.social-link:hover {
+    color: var(--color-gold) !important;
+    transition: color 0.25s ease;
+}
+
+/* Ajustes finos para celulares pequeños */
+@media (max-width: 576px) {
+    .hero-section {
+        min-height: 75vh;
+    }
+
+    .menu-img {
+        height: 185px;
+    }
+
+    .legal-bar {
+        font-size: 0.72rem;
+    }
+}
